@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Contract Document Generator"
+                    icon-name="standard:document">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-record-picker
+                label="Select Opportunity"
+                placeholder="Search Opportunities..."
+                object-api-name="Opportunity"
+                onchange={handleOpportunityChange}>
+            </lightning-record-picker>
+
+            <lightning-record-picker
+                label="Select Document Template"
+                placeholder="Search Templates..."
+                object-api-name="Document_Template__c"
+                onchange={handleTemplateChange}
+                class="slds-m-top_medium">
+            </lightning-record-picker>
+
+            <lightning-button
+                label="Generate Document"
+                variant="brand"
+                onclick={handleGenerate}
+                class="slds-m-top_medium">
+            </lightning-button>
+
+            <p class="slds-m-top_medium">{message}</p>
+
+        </div>
+    </lightning-card>
+</template>

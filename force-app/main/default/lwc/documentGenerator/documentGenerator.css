@@ -1,0 +1,12 @@
+:host {
+    display: block;
+}
+
+lightning-button {
+    margin-top: 15px;
+}
+
+p {
+    font-weight: bold;
+    margin-top: 15px;
+}
